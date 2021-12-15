@@ -11,7 +11,7 @@ Endflix is a clone of of the famous streaming service netflix. Netflix is an app
 - Upon signing up or signing in, users will be able to create profiles and select avatars.
 - Upon logging in or signing up, the user will be taken to their account's who’s watching profiles.
 - Upon signing up, users will be able to see an error if valid credential requirements aren't met.
-- Upon logging in, users will see an error stating they have entered the wrong credentials.
+- Upon logging in, users will see an error stating if they have entered the wrong credentials.
 
 ## 3. Profiles (CRUD)(2 Days)
 - Users will be able to create a profile (CREATE)
