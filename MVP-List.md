@@ -1,4 +1,4 @@
-Endflix is a clone of of the famous streaming service netflix. Netflix offers a library of films and television series to its subscribers.
+Endflix is a clone of of the famous streaming service netflix. Netflix is an app that offers a library of films and television series to its subscribers.
 
 # Timeline
 
