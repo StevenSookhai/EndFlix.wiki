@@ -14,7 +14,7 @@ Endflix is a clone of of the famous streaming service netflix. Netflix is an app
 ## 3. Profiles (CRUD)(2 Days)
 - Users will be able to create a profile (CREATE)
 - Users will be able to Delete a profile (DELETE)
-- Users will be able to edit a profile (Update)
+- Users will be able to edit a profile (UPDATE)
 - Upon logging in, users will be able to see their created profiles (READ)
 
 ## 4. Browsing Genres (3 days)
