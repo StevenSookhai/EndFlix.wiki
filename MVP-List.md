@@ -26,9 +26,12 @@ Endflix is a clone of of the famous streaming service netflix. Netflix is an app
 - While playing a title, the user should be able to pause, rewind, and fast-forward the video.
 - On each title's page, unique information will be displayed on that movie's page. An add to list button will also be displayed on the movie’s page.
 - Users will also be able to exit the video and return to the homepage.
-## 6. User MyList(2 day)
-- Each user will have their own unique my list.
-- Users will be able to add/delete movies from their list.
+## 6. User MyList (CRD)(2 day)
+- Each user will have their own unique my list. (READ)
+- Users will be able to add/delete movies from their list. (CREATE)/(DELETE)
+- While browsing a movie, users will be able to add that movie to their myList.
+- While watching a movie, users will be able to add that movie to their myList.
+
 ## 7. Search (2 days)
 - Users should be able to search movies by title.
 ## 8. Production README (0.5 days)
