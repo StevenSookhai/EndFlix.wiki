@@ -40,7 +40,7 @@ index on `[:user_id, :video_id], unique: true`
 |`id`|	integer|	not null, primary key|
 |`name`	|string	|not null, indexed, unique|
 |`type`|	string|	not null|
-|`genre_id`|	string|	not null,foreign key, indexed|
+|`genre_id`|	string|	not null,foreign key|
 |`description `| text	|not null|
 |`created_at`|	datetime|	not null|
 |`updated_at`|	datetime|	not null|
