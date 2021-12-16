@@ -32,7 +32,7 @@
 |`created_at`	|datetime	|not null|
 |`updated_at`	|datetime	|not null|
 
-index on `[:user_id, :video_id], unique: true`
+index on `[:profile_id, :video_id], unique: true`
 
 ## `movie`
 |column name|	data type|	details|
