@@ -16,7 +16,7 @@
 |---|---|---|
 |`id`|	integer|	not null, primary key|
 |`user_id`|	integer|	not null, indexed, foreign key|
-|`name`	|string|	not null|
+|`name`	|string|	not null,unique|
 |`created_at`|	datetime|	not null|
 |`updated_at`|	datetime|	not null|
 
@@ -38,22 +38,10 @@ index on `[:profile_id, :video_id], unique: true`
 |column name|	data type|	details|
 |---|---|---|
 |`id`|	integer|	not null, primary key|
-|`name`	|string	|not null, indexed, unique|
-|`type`|	string|	not null|
-|`genre_id`|	string|	not null,foreign key|
+|`title`	|string	|not null, indexed, unique|
+|`genre`|	string|	not null|
 |`description `| text	|not null|
 |`created_at`|	datetime|	not null|
 |`updated_at`|	datetime|	not null|
 
-- index on `name, unique: true`
-- `genre_id` references genres
-
-## `genres`
-|column name|	data type|	details|
-|---|---|---|
-|`id`|	integer	|not null, primary key|
-|`name`|	string|	not null, indexed, unique|
-|`created_at`	|datetime	|not null|
-|`updated_at`|	datetime|	not null|
-
-- index on `name, unique: true`
+- index on `title, unique: true`
