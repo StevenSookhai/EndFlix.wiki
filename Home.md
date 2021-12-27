@@ -4,4 +4,4 @@ Welcome to the [EndFlix]() wiki!
 - [Schema](https://github.com/StevenSookhai/EndFlix/wiki/Schema)
 - [Backend Routes](https://github.com/StevenSookhai/EndFlix/wiki/Backend-Routes)
 - [Sample State](https://github.com/StevenSookhai/EndFlix/wiki/Sample-State)
-- [Frontend Routes]()
+- [Frontend Routes](https://github.com/StevenSookhai/EndFlix/wiki/Frontend-Routes)
