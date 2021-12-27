@@ -25,7 +25,7 @@
 
 - `POST /api/my-list/` - add a movie to a mylist
 - `DELETE /api/my-list/:id` - remove a movie from a mylist
-= `GET /api/my-lists/:id` - get all movies for current list 
+- `GET /api/my-lists/:id` - get all movies for current list 
 
 ### `movies`
 
