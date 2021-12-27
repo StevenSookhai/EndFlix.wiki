@@ -23,5 +23,5 @@
    - `movieItem`
 
 ## Modals
-- `signUp`
-- `profileDetails`
+- signUp
+- profileDetails
