@@ -6,10 +6,6 @@
                 id: 1,
                 email: 'stevensookhai@gmail.com'
             }
-            2:{
-               id: 2,
-               email: 'stevensookhai100@gmail.com'
-            }
 
         },
         profiles: {
@@ -21,7 +17,7 @@
             2: {
                 id: 2,
                 name: 'Steven_100',
-                userId: 2
+                userId: 1
             }
         },
         lists: {
