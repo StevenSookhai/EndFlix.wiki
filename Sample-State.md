@@ -58,7 +58,6 @@
     errors: {
         login: ['Incorrect credentials'],
         profiles:['Name must be unique']
-        lists: ['This movie is exist in your list.']
     }
 }
 ```
