@@ -23,5 +23,6 @@
    - `movieItem`
 
 ## Modals
+- movieShowPage
 - signUp
 - profileDetails
